@@ -18,7 +18,7 @@ Releases up to v0.2.2 are described in their [GitHub release notes](https://gith
 - **Breaking:** `lang` now defaults to `"auto"` (whisper-cli `-l auto`, whisperx language detection) instead of `"it"`. Set `lang = "it"` in `~/.config/nastro/config.toml` to keep forcing Italian.
 - Known ggml models are downloaded from a pinned huggingface.co commit instead of the moving `main` branch.
 - Unknown commands print the full usage.
-- Builds require Go 1.26.9 or later (the `go` directive in go.mod), which fixes reachable standard library vulnerabilities in `net/http` and `crypto/tls`.
+- Builds require Go 1.26.11 or later (the `go` directive in go.mod), which fixes reachable standard library vulnerabilities in `net/http`, `crypto/tls` and `crypto/x509` (GO-2026-6859, GO-2026-6809).
 
 ### Security
 
